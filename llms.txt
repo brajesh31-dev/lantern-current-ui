@@ -1,0 +1,14 @@
+# Lantern Current UI
+
+Eight original standalone Web Components for river signals and lantern control.
+
+- [Signal Beacon](beacon/): Hold the latch, then release to light the river.
+- [Wick Trim](wick/): Dim a lamp to an ember or warm it to reading light.
+- [Berth Selector](berth/): Route the ferry to the quay, bend, or island landing.
+- [Lock Water Band](level/): Set the lower and upper limits without crossing the bands.
+- [Lantern Hoist](hoist/): Raise the lantern four rungs, or release it back to the boat.
+- [Crossing Timer](crossing/): Run a crossing, hold its place, or return it to the starting bank.
+- [Signal Board](signal/): Light the travel, waiting, and arrival panels independently.
+- [Drift Dial](drift/): Move the buoy across an eddy: a wider throw leaves a longer wake.
+- [API](docs/API.md)
+- [Release phases](PHASES.md)
