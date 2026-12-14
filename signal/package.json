@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/lantern-current-ui-signal",
+  "version": "1.0.0",
+  "description": "Light the travel, waiting, and arrival panels independently.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": "./signal.js",
+  "files": [
+    "signal.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/lantern-current-ui.git",
+    "directory": "signal"
+  }
+}
