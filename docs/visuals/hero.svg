@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 409" role="img" aria-labelledby="title desc"><title id="title">Lantern Current, river signals after dark</title><desc id="desc">A paper lantern shines above a water reflection, beside a lock-room inventory plate with the project title.</desc>
+<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#41324a"/><stop offset=".58" stop-color="#222137"/><stop offset="1" stop-color="#1b293f"/></linearGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fff0c5"/><stop offset=".4" stop-color="#f4b480"/><stop offset="1" stop-color="#9b5764"/></linearGradient><linearGradient id="brass"><stop stop-color="#765365"/><stop offset=".43" stop-color="#efc594"/><stop offset="1" stop-color="#9b7780"/></linearGradient><linearGradient id="wet" x2="0" y2="1"><stop stop-color="#ffd2a2" stop-opacity=".67"/><stop offset="1" stop-color="#f0a88b" stop-opacity="0"/></linearGradient><radialGradient id="bloom"><stop stop-color="#fdb780" stop-opacity=".47"/><stop offset="1" stop-color="#fdb780" stop-opacity="0"/></radialGradient><pattern id="scale" width="27" height="27" patternUnits="userSpaceOnUse"><path d="M0 .5h27m-26.5 0v27" stroke="#cdd2ee" opacity=".13"/></pattern></defs>
+<rect x="1" y="1" width="1238" height="407" rx="25" fill="url(#night)" stroke="#9385a2" stroke-width="2"/><rect x="18" y="18" width="1204" height="373" rx="15" fill="url(#scale)" stroke="#aa91a1" stroke-opacity=".67"/>
+<path d="M30 83V30h58m1064 0h58v53m0 248v48h-58m-1064 0H30v-48" fill="none" stroke="#e7b789" stroke-width="2"/>
+<path d="M26 278q101-42 215-31t179-5 130-17 160 16 153-3 178 13 170-14v148H26z" fill="#252842" opacity=".85"/>
+<path d="M32 291q128-21 248-10t188-7 164-1 250-3 322-10m-1170 53q114-22 244-9t180-7 193-1 195-10 342 1m-1149 49q96-12 232-6t222-4 170 2 178-6 356-4" fill="none" stroke="#b6a8c7" opacity=".37"/>
+<path d="M678 211v-94h70v94m-55-94v-26h38v26m362 99v-89h59v89m-46-89v-18h34v18" stroke="#8e86aa" stroke-opacity=".56" fill="none" stroke-width="2"/>
+<ellipse cx="940" cy="161" rx="228" ry="165" fill="url(#bloom)"/>
+<path d="M887 244q54 12 104 0l107 99H785z" fill="url(#wet)"/>
+<path d="M809 285q129 13 249 0m-204 17q90 10 164 1m-133 21q49 5 117-1m-133 14q61 7 124 0" fill="none" stroke="#f5ca9d" stroke-opacity=".47" stroke-width="2" stroke-linecap="round"/>
+<path d="M937 41v76m-42-20h86" stroke="url(#brass)" stroke-width="6"/>
+<path d="M888 124q48-24 100 0l22 98q-75 47-144 0z" fill="url(#paper)" stroke="#f2c59a" stroke-width="2"/>
+<path d="M891 122q47-19 98 2m-119 98q69 43 138 0" stroke="url(#brass)" fill="none" stroke-width="7"/>
+<path d="M888 135q-20 45-14 80m33-88q-17 49-10 106m40-110v120m26-116q16 52 14 105m11-100q26 46 14 83" fill="none" stroke="#9d605d" opacity=".67"/>
+<rect x="60" y="65" width="608" height="261" rx="10" fill="#2b243d" fill-opacity=".92" stroke="#ad91a4"/>
+<text x="83" y="104" font-family="monospace" font-size="18" letter-spacing="4" fill="#ebbc9c">ARCHIVE 09 / THE LOCK ROOM</text><path d="M82 126h560" stroke="#b396a5" opacity=".58"/>
+<text x="81" y="198" font-family="Georgia, serif" font-size="81" letter-spacing="-2" fill="#fff1e6">Lantern Current</text>
+<text x="84" y="237" font-family="system-ui,sans-serif" font-size="20" fill="#e9d3e1">River instruments in brass, paper, and light</text>
+<text x="84" y="276" font-family="monospace" font-size="16" letter-spacing="2" fill="#f7c6a0">08 STANDALONE CONTROLS</text><text x="85" y="303" font-family="system-ui,sans-serif" font-size="15" fill="#e9d3e1">Original work by Brajesh Kumar</text>
+</svg>
