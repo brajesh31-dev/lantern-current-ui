@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/lantern-current-ui-beacon",
+  "version": "1.0.0",
+  "description": "Hold the latch, then release to light the river.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": "./beacon.js",
+  "files": [
+    "beacon.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/lantern-current-ui.git",
+    "directory": "beacon"
+  }
+}
