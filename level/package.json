@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/lantern-current-ui-level",
+  "version": "1.0.0",
+  "description": "Set the lower and upper limits without crossing the bands.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": "./level.js",
+  "files": [
+    "level.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/lantern-current-ui.git",
+    "directory": "level"
+  }
+}
