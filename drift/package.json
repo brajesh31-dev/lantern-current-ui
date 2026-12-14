@@ -1,0 +1,18 @@
+{
+  "name": "@brajesh31-dev/lantern-current-ui-drift",
+  "version": "1.0.0",
+  "description": "Move the buoy across an eddy: a wider throw leaves a longer wake.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Brajesh Kumar",
+  "sideEffects": true,
+  "exports": "./drift.js",
+  "files": [
+    "drift.js"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/lantern-current-ui.git",
+    "directory": "drift"
+  }
+}
