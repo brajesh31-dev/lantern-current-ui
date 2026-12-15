@@ -12,3 +12,4 @@ Eight original standalone Web Components for river signals and lantern control.
 - [Drift Dial](drift/): Move the buoy across an eddy: a wider throw leaves a longer wake.
 - [API](docs/API.md)
 - [Release phases](PHASES.md)
+- [Integration desk](examples/lantern-desk/index.html)
