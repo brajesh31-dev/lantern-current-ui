@@ -2,11 +2,19 @@
 
 # Lantern Current UI
 
-[MIT](LICENSE) · [Component API](docs/API.md) · [Motion study](docs/MOTION.md) · [Distribution](docs/DISTRIBUTION.md)
+[🎛️ Live gallery](https://brajesh31-dev.github.io/lantern-current-ui/) · [🏮 Miniature lantern desk](https://brajesh31-dev.github.io/lantern-current-ui/examples/lantern-desk/) · [📦 Releases](https://github.com/brajesh31-dev/lantern-current-ui/releases) · [⚖️ MIT](LICENSE)
 
 Eight browser-native river instruments drawn in indigo, paper and brass. Hold the Signal Beacon to load the latch, then release: the cover travels first, the lamp warms the channel, and the first reflection crest fades into an open, quiet state.
 
 ![Signal Beacon preload, reflection crest, and open rest](docs/visuals/motion.svg)
+
+## Contents
+
+- [Component collection](#component-collection)
+- [Try from source](#try-from-source)
+- [Use an instrument](#use-an-instrument)
+- [Practice with the miniature lantern desk](#practice-with-the-miniature-lantern-desk)
+- [Documentation](#documentation)
 
 ## Component collection
 
@@ -46,6 +54,12 @@ Open `http://localhost:8080/`, or `http://localhost:8080/beacon/` for one instru
 ```
 
 This example assumes a file served from the source root. Importing one module registers one element; the umbrella entry registers all eight. A programmatic `value` change updates the control without emitting an event.
+
+## Practice with the miniature lantern desk
+
+The [desk example](examples/lantern-desk/index.html) shows how to combine Wick Trim and Signal Board into a review-before-apply interaction. It begins at **44% brightness** with **Travel** selected. Move brightness or change a caption: the preview updates, but **Applied in this tab** does not. Select **Apply cue** to record the draft in memory, or **Restore applied cue** to restore both controls silently. Reloading starts a new session.
+
+The same pattern works for user interface preferences that should not take effect immediately. The example uses only each instrument's documented value and event. It neither reads the illustrated SVG nor changes any of the eight original instruments.
 
 ## Documentation
 
