@@ -125,8 +125,22 @@ try{
   if(m==="signal"){await key(" ","Space",32);await deep(m,"rt.querySelectorAll('input[data-bit]')[2].focus()");await key(" ","Space",32);assert.equal(await inspect(m,"e.value"),4);}
   if(m==="drift"){await key("End","End",35);assert.equal(await inspect(m,"e.value"),100);assert.equal(await opacity(m,".trail"),0);}
  }
+ await go("/examples/lantern-desk/","current-wick");
+ const display=()=>expr("[document.querySelector('#draft').value,document.querySelector('#accepted').value,document.querySelector('#apply').disabled,document.querySelector('#restore').disabled]");
+ await waitFor(async()=> (await display())[0]==="Lamp 44% · Captions: Travel");
+ assert.deepEqual(await display(),["Lamp 44% · Captions: Travel","Lamp 44% · Captions: Travel",true,true]);
+ await deep("wick","q('#a').focus()");await key("End","End",35);
+ await deep("signal","rt.querySelectorAll('input[data-bit]')[2].focus()");await key(" ","Space",32);
+ assert.deepEqual(await display(),["Lamp 100% · Captions: Travel, Arrive","Lamp 44% · Captions: Travel",false,false]);
+ await expr("document.querySelector('#apply').focus()");await key("Enter","Enter",13);
+ assert.deepEqual(await display(),["Lamp 100% · Captions: Travel, Arrive","Lamp 100% · Captions: Travel, Arrive",true,true]);
+ await deep("wick","q('#a').focus()");await key("Home","Home",36);
+ assert.equal((await display())[0],"Lamp 0% · Captions: Travel, Arrive");
+ await expr("document.querySelector('#restore').focus()");await key("Enter","Enter",13);
+ assert.deepEqual(await display(),["Lamp 100% · Captions: Travel, Arrive","Lamp 100% · Captions: Travel, Arrive",true,true]);
+ assert.equal(await expr("document.documentElement.scrollWidth <= innerWidth"),true,"desk at 390 px");
  assert.deepEqual(errors,[]);
- console.log("Chromium passed: nine routes, exact Pages identity, held-vs-tap beacon crest, crossing pause and reset, 390px keyboard, mobile touch cancellation, reduced motion.");
+ console.log("Chromium passed: ten routes and lantern desk apply/restore, exact Pages identity, held-vs-tap beacon crest, crossing pause and reset, 390px keyboard, mobile touch cancellation, reduced motion.");
 }finally{
  socket?.close();browser.kill();server.close();await sleep(200);await rm(dir,{recursive:true,force:true,maxRetries:3});
 }
